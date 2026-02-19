@@ -1,0 +1,51 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(114, 114, 114);
+    display: flex;
+    justify-content: center;
+
+    margin-top: 100px;
+}
+.leForm{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+main{
+    display: block;
+    background-color: rgb(247, 239, 225);
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0 20px 30px rgba(197, 130, 163, 0.726);
+    text-align: center;
+    color: rgba(31, 29, 29, 0.8);
+    max-width: 500px;
+}
+input{
+    width: 350px;
+    padding: 7px;
+    border: 2px solid rgba(0, 0, 0, 0.171);
+    border-radius: 7px;
+    font-size: 15px;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(160, 60, 110);
+    color: rgba(255, 255, 255, 0.8);
+    border-radius: 7px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+button:hover{
+    background-color:rgb(255, 164, 209);
+    color: rgba(0, 0, 0, 0.8);
+} 
